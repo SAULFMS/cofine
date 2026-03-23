@@ -1,0 +1,192 @@
+[
+  {
+    "Type": "DIVISION",
+    "KeyInt": 1989237910,
+    "Key": "AgenciaDePublicidad",
+    "Value": "Advertising agency",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "Division"
+  },
+  {
+    "Type": "DIVISION",
+    "KeyInt": 1103956973,
+    "Key": "Agropecuario",
+    "Value": "Agriculture and livestock",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "Division"
+  },
+  {
+    "Type": "DIVISION",
+    "KeyInt": 1982293256,
+    "Key": "Alimentos",
+    "Value": "Food",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "Division"
+  },
+  {
+    "Type": "DIVISION",
+    "KeyInt": 1382633215,
+    "Key": "Comercio",
+    "Value": "Commerce",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "Division"
+  },
+  {
+    "Type": "DIVISION",
+    "KeyInt": 682116368,
+    "Key": "Construccion",
+    "Value": "Construction",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "Division"
+  },
+  {
+    "Type": "DIVISION",
+    "KeyInt": 705176971,
+    "Key": "Corporate",
+    "Value": "Corporate",
+    "Inapplicable_": [],
+    "IsDeleted_": true,
+    "StatusId_": 1,
+    "t_": "Division"
+  },
+  {
+    "Type": "DIVISION",
+    "KeyInt": 1668191703,
+    "Key": "DesarrolloDeViviendas",
+    "Value": "Housing development",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "Division"
+  },
+  {
+    "Type": "DIVISION",
+    "KeyInt": 391681716,
+    "Key": "DisenoArquitectonico",
+    "Value": "Architectural design",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "Division"
+  },
+  {
+    "Type": "DIVISION",
+    "KeyInt": 904007609,
+    "Key": "FinancialInstitution",
+    "Value": "Financial Institution",
+    "Inapplicable_": [],
+    "IsDeleted_": true,
+    "StatusId_": 1,
+    "t_": "Division"
+  },
+  {
+    "Type": "DIVISION",
+    "KeyInt": 683450835,
+    "Key": "Industrial",
+    "Value": "Industrial",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "Division"
+  },
+  {
+    "Type": "DIVISION",
+    "KeyInt": 1744265508,
+    "Key": "Inmobiliario",
+    "Value": "Real estate",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "Division"
+  },
+  {
+    "Type": "DIVISION",
+    "KeyInt": 1998347524,
+    "Key": "LargeCorporate",
+    "Value": "Large Corporate",
+    "Inapplicable_": [],
+    "IsDeleted_": true,
+    "StatusId_": 1,
+    "t_": "Division"
+  },
+  {
+    "Type": "DIVISION",
+    "KeyInt": 1538848582,
+    "Key": "Medicina",
+    "Value": "Medicine",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "Division"
+  },
+  {
+    "Type": "DIVISION",
+    "KeyInt": 1009905946,
+    "Key": "NonFinancialInstitution",
+    "Value": "Non-Financial Institution",
+    "Inapplicable_": [],
+    "IsDeleted_": true,
+    "StatusId_": 1,
+    "t_": "Division"
+  },
+  {
+    "Type": "DIVISION",
+    "KeyInt": 72237535,
+    "Key": "PersonaFisica",
+    "Value": "Natural person",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "Division"
+  },
+  {
+    "Type": "DIVISION",
+    "KeyInt": 2119189655,
+    "Key": "Primario",
+    "Value": "Primary sector",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "Division"
+  },
+  {
+    "Type": "DIVISION",
+    "KeyInt": 34566997,
+    "Key": "ProduccionYComercializacion",
+    "Value": "Production and marketing",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "Division"
+  },
+  {
+    "Type": "DIVISION",
+    "KeyInt": 616642905,
+    "Key": "Servicios",
+    "Value": "Services",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "Division"
+  },
+  {
+    "Type": "DIVISION",
+    "KeyInt": 30386958,
+    "Key": "Transporte",
+    "Value": "Transportation",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "Division"
+  }
+]

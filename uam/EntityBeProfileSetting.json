@@ -1,0 +1,30 @@
+[
+  {
+    "EntityBeProfileSettingId": "46800371-aaaf-4426-ad3b-d0c0c582ba1f",
+    "FunctionalProfileSettingId": "56ccaff8-7d87-41de-a3c7-971353ca26af",
+    "BeApplicationAccess": null,
+    "ViewDealAccess": null,
+    "ViewEntityAccess": null,
+    "BePortfolioAccess": null,
+    "BeSearchAccess": null,
+    "BeWorkflowQueueAccess": null,
+    "SimpleOrigination": null,
+    "Inapplicable_": [],
+    "WFId_": "00000000-0000-0000-0000-000000000000",
+    "TaskId_": "00000000-0000-0000-0000-000000000000",
+    "VersionId_": 1,
+    "BaseVersionId_": 0,
+    "IsLatestVersion_": true,
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "CreatedBy_": "marthagalindo",
+    "CreatedDate_": "2026-03-03T19:05:17.00015Z",
+    "UpdatedBy_": null,
+    "UpdatedDate_": null,
+    "t_": "EntityBeProfileSetting",
+    "ContextUserId_": "marthagalindo",
+    "IsValid_": true,
+    "IsVisible_": true,
+    "SnapshotId_": 0
+  }
+]

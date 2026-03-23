@@ -1,0 +1,13 @@
+Entity.attr.model.Entity.CtmDateOfIncorporation=Fecha de Incorporación
+Entity.attr.model.Entity.CtmEstimateDispositionDate=Fecha de Disposición Estimada 
+Entity.attr.model.Entity.CtmSystemId=ID del Estado Financiero
+Entity.attr.model.Entity.viewModel.EntityEdit.BusinessPortfolio=Cartera de crédito
+Entity.attr.model.Entity.viewModel.EntityEdit.CountryOfInc=País
+Entity.attr.model.Entity.viewModel.EntityEdit.CreditPortfolio=Cartera de negocio
+Entity.attr.model.Entity.viewModel.EntityEdit.Division=Giro
+Entity.attr.model.Entity.viewModel.EntityEdit.EstablishmentDate=Fecha de Disposición Estimada
+Entity.attr.model.Entity.viewModel.EntityEdit.OnList=Estatus de cumplimiento
+Entity.attr.model.Entity.viewModel.EntityEdit.PrimaryCreditOfficer=Ejecutivo de Crédito
+Entity.attr.model.Entity.viewModel.EntityEdit.ProvinceStateOfIncorporation=Estado/Provincia/Región
+Entity.attr.model.Entity.viewModel.EntityEdit.RegistrationNumber=Número de Crédito
+Entity.visAttr.viewModel.EntityEdit.OtherOfficer=Gerente de crédito

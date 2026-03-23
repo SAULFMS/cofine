@@ -1,0 +1,26 @@
+[
+  {
+    "DmsSystemSettingId": "364543e5-986b-4e55-9344-6d9bad5ae47c",
+    "SourceDatabaseProvider": null,
+    "SystemSettingId": "14700269-cb8b-462e-ae1d-16816ffa19f7",
+    "EnableEmailNotification": null,
+    "EmailRecipients": null,
+    "Inapplicable_": [],
+    "WFId_": "00000000-0000-0000-0000-000000000000",
+    "TaskId_": "00000000-0000-0000-0000-000000000000",
+    "VersionId_": 1,
+    "BaseVersionId_": 0,
+    "IsLatestVersion_": true,
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "CreatedBy_": "gcoelho",
+    "CreatedDate_": "2026-02-03T18:50:39.466195Z",
+    "UpdatedBy_": null,
+    "UpdatedDate_": null,
+    "t_": "DmsSystemSetting",
+    "ContextUserId_": "gcoelho",
+    "IsValid_": true,
+    "IsVisible_": true,
+    "SnapshotId_": 0
+  }
+]

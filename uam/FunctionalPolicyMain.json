@@ -1,0 +1,25 @@
+[
+  {
+    "PolicyCategoryId": "b5436f9c-0213-444b-8ae0-51f93e7dfce1",
+    "Inapplicable_": [],
+    "Associations_": [
+      "FunctionalPolicy"
+    ],
+    "WFId_": "00000000-0000-0000-0000-000000000000",
+    "TaskId_": "00000000-0000-0000-0000-000000000000",
+    "VersionId_": 15,
+    "BaseVersionId_": 14,
+    "IsLatestVersion_": true,
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "CreatedBy_": "admin",
+    "CreatedDate_": "2025-12-09T04:32:27.333581Z",
+    "UpdatedBy_": "adminMS",
+    "UpdatedDate_": "2026-02-19T15:10:34.351509Z",
+    "t_": "FunctionalPolicyMain",
+    "ContextUserId_": "adminMS",
+    "IsValid_": true,
+    "IsVisible_": true,
+    "SnapshotId_": 0
+  }
+]

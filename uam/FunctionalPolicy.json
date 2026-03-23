@@ -1,0 +1,508 @@
+[
+  {
+    "PolicyId": "d1e4c9d2-8c23-4c10-8b77-2eca51bc3019",
+    "PolicyCategoryId": "b5436f9c-0213-444b-8ae0-51f93e7dfce1",
+    "FunctionalProfile": "27354d88-03e8-450c-a533-b4ba660b4c26",
+    "PolicyDescription": null,
+    "Inapplicable_": [],
+    "Associations_": [
+      "UserDimension"
+    ],
+    "UserDimension": [
+      {
+        "DimensionId": "UserRole",
+        "DimensionValue": "AA",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "BusinessPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "CreditPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      }
+    ],
+    "WFId_": "00000000-0000-0000-0000-000000000000",
+    "TaskId_": "00000000-0000-0000-0000-000000000000",
+    "VersionId_": 1,
+    "BaseVersionId_": 0,
+    "IsLatestVersion_": true,
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "CreatedBy_": "admin",
+    "CreatedDate_": "2025-12-17T17:19:57.292782Z",
+    "UpdatedBy_": null,
+    "UpdatedDate_": null,
+    "t_": "FunctionalPolicy",
+    "ContextUserId_": "admin",
+    "IsValid_": true,
+    "IsVisible_": true,
+    "SnapshotId_": 0
+  },
+  {
+    "PolicyId": "672c6b7a-c94a-4682-84ba-f89a409c863b",
+    "PolicyCategoryId": "b5436f9c-0213-444b-8ae0-51f93e7dfce1",
+    "FunctionalProfile": "f2c29400-dd59-4ebe-99ce-170d1bfc5c0d",
+    "PolicyDescription": null,
+    "Inapplicable_": [],
+    "Associations_": [
+      "UserDimension"
+    ],
+    "UserDimension": [
+      {
+        "DimensionId": "UserRole",
+        "DimensionValue": "AA",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "BusinessPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "CreditPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      }
+    ],
+    "WFId_": "00000000-0000-0000-0000-000000000000",
+    "TaskId_": "00000000-0000-0000-0000-000000000000",
+    "VersionId_": 1,
+    "BaseVersionId_": 0,
+    "IsLatestVersion_": true,
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "CreatedBy_": "admin",
+    "CreatedDate_": "2025-12-17T17:20:49.835686Z",
+    "UpdatedBy_": null,
+    "UpdatedDate_": null,
+    "t_": "FunctionalPolicy",
+    "ContextUserId_": "admin",
+    "IsValid_": true,
+    "IsVisible_": true,
+    "SnapshotId_": 0
+  },
+  {
+    "PolicyId": "6d671c01-b379-473d-8217-d876045e9ca2",
+    "PolicyCategoryId": "b5436f9c-0213-444b-8ae0-51f93e7dfce1",
+    "FunctionalProfile": "9f757048-1ea7-452c-8271-66c45348b858",
+    "PolicyDescription": null,
+    "Inapplicable_": [],
+    "Associations_": [
+      "UserDimension"
+    ],
+    "UserDimension": [
+      {
+        "DimensionId": "UserRole",
+        "DimensionValue": "SO",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "BusinessPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "CreditPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      }
+    ],
+    "WFId_": "00000000-0000-0000-0000-000000000000",
+    "TaskId_": "00000000-0000-0000-0000-000000000000",
+    "VersionId_": 1,
+    "BaseVersionId_": 0,
+    "IsLatestVersion_": true,
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "CreatedBy_": "adminMS",
+    "CreatedDate_": "2025-12-26T19:18:40.817628Z",
+    "UpdatedBy_": null,
+    "UpdatedDate_": null,
+    "t_": "FunctionalPolicy",
+    "ContextUserId_": "adminMS",
+    "IsValid_": true,
+    "IsVisible_": true,
+    "SnapshotId_": 0
+  },
+  {
+    "PolicyId": "f4dd7152-b73a-41fe-ae88-7c31b318cfa0",
+    "PolicyCategoryId": "b5436f9c-0213-444b-8ae0-51f93e7dfce1",
+    "FunctionalProfile": "fb864bf5-b969-4614-ad79-a1696c8c355f",
+    "PolicyDescription": null,
+    "Inapplicable_": [],
+    "Associations_": [
+      "UserDimension"
+    ],
+    "UserDimension": [
+      {
+        "DimensionId": "UserRole",
+        "DimensionValue": "DC",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "BusinessPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "CreditPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      }
+    ],
+    "WFId_": "00000000-0000-0000-0000-000000000000",
+    "TaskId_": "00000000-0000-0000-0000-000000000000",
+    "VersionId_": 1,
+    "BaseVersionId_": 0,
+    "IsLatestVersion_": true,
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "CreatedBy_": "adminMS",
+    "CreatedDate_": "2025-12-26T19:19:11.751091Z",
+    "UpdatedBy_": null,
+    "UpdatedDate_": null,
+    "t_": "FunctionalPolicy",
+    "ContextUserId_": "adminMS",
+    "IsValid_": true,
+    "IsVisible_": true,
+    "SnapshotId_": 0
+  },
+  {
+    "PolicyId": "c0cb2a95-11c1-43b4-8716-8c00b3c6ce83",
+    "PolicyCategoryId": "b5436f9c-0213-444b-8ae0-51f93e7dfce1",
+    "FunctionalProfile": "9b293a5b-316d-4917-a08b-a05d364b50fe",
+    "PolicyDescription": null,
+    "Inapplicable_": [],
+    "Associations_": [
+      "UserDimension"
+    ],
+    "UserDimension": [
+      {
+        "DimensionId": "UserRole",
+        "DimensionValue": "AC",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "BusinessPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "CreditPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      }
+    ],
+    "WFId_": "00000000-0000-0000-0000-000000000000",
+    "TaskId_": "00000000-0000-0000-0000-000000000000",
+    "VersionId_": 1,
+    "BaseVersionId_": 0,
+    "IsLatestVersion_": true,
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "CreatedBy_": "adminMS",
+    "CreatedDate_": "2025-12-26T19:19:31.367714Z",
+    "UpdatedBy_": null,
+    "UpdatedDate_": null,
+    "t_": "FunctionalPolicy",
+    "ContextUserId_": "adminMS",
+    "IsValid_": true,
+    "IsVisible_": true,
+    "SnapshotId_": 0
+  },
+  {
+    "PolicyId": "b85b1d46-45b2-4056-ac22-dbc3803ee6cd",
+    "PolicyCategoryId": "b5436f9c-0213-444b-8ae0-51f93e7dfce1",
+    "FunctionalProfile": "56ccaff8-7d87-41de-a3c7-971353ca26af",
+    "PolicyDescription": null,
+    "Inapplicable_": [],
+    "Associations_": [
+      "UserDimension"
+    ],
+    "UserDimension": [
+      {
+        "DimensionId": "UserRole",
+        "DimensionValue": "PRA",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "BusinessPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "CreditPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      }
+    ],
+    "WFId_": "00000000-0000-0000-0000-000000000000",
+    "TaskId_": "00000000-0000-0000-0000-000000000000",
+    "VersionId_": 1,
+    "BaseVersionId_": 0,
+    "IsLatestVersion_": true,
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "CreatedBy_": "adminMS",
+    "CreatedDate_": "2025-12-26T19:19:53.895675Z",
+    "UpdatedBy_": null,
+    "UpdatedDate_": null,
+    "t_": "FunctionalPolicy",
+    "ContextUserId_": "adminMS",
+    "IsValid_": true,
+    "IsVisible_": true,
+    "SnapshotId_": 0
+  },
+  {
+    "PolicyId": "e31c40da-1c35-4657-bb41-9741642dc457",
+    "PolicyCategoryId": "b5436f9c-0213-444b-8ae0-51f93e7dfce1",
+    "FunctionalProfile": "130e183c-d471-4297-9428-673c926abb4b",
+    "PolicyDescription": null,
+    "Inapplicable_": [],
+    "Associations_": [
+      "UserDimension"
+    ],
+    "UserDimension": [
+      {
+        "DimensionId": "UserRole",
+        "DimensionValue": "CRMA",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "BusinessPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "CreditPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      }
+    ],
+    "WFId_": "00000000-0000-0000-0000-000000000000",
+    "TaskId_": "00000000-0000-0000-0000-000000000000",
+    "VersionId_": 1,
+    "BaseVersionId_": 0,
+    "IsLatestVersion_": true,
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "CreatedBy_": "adminMS",
+    "CreatedDate_": "2025-12-26T19:25:07.988994Z",
+    "UpdatedBy_": null,
+    "UpdatedDate_": null,
+    "t_": "FunctionalPolicy",
+    "ContextUserId_": "adminMS",
+    "IsValid_": true,
+    "IsVisible_": true,
+    "SnapshotId_": 0
+  },
+  {
+    "PolicyId": "4d25b214-b56f-418e-8b5d-d3a9ffea932d",
+    "PolicyCategoryId": "b5436f9c-0213-444b-8ae0-51f93e7dfce1",
+    "FunctionalProfile": "96099cb4-7e28-454b-b769-5957ba300f7f",
+    "PolicyDescription": null,
+    "Inapplicable_": [],
+    "Associations_": [
+      "UserDimension"
+    ],
+    "UserDimension": [
+      {
+        "DimensionId": "UserRole",
+        "DimensionValue": "HNP",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "BusinessPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "CreditPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      }
+    ],
+    "WFId_": "00000000-0000-0000-0000-000000000000",
+    "TaskId_": "00000000-0000-0000-0000-000000000000",
+    "VersionId_": 1,
+    "BaseVersionId_": 0,
+    "IsLatestVersion_": true,
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "CreatedBy_": "adminMS",
+    "CreatedDate_": "2025-12-30T17:50:00.43742Z",
+    "UpdatedBy_": null,
+    "UpdatedDate_": null,
+    "t_": "FunctionalPolicy",
+    "ContextUserId_": "adminMS",
+    "IsValid_": true,
+    "IsVisible_": true,
+    "SnapshotId_": 0
+  },
+  {
+    "PolicyId": "b0294f6e-4c23-4ccc-88a4-5a6d81f35076",
+    "PolicyCategoryId": "b5436f9c-0213-444b-8ae0-51f93e7dfce1",
+    "FunctionalProfile": "47565cf3-a588-4b5e-a813-d6d6f8361ba5",
+    "PolicyDescription": null,
+    "Inapplicable_": [],
+    "Associations_": [
+      "UserDimension"
+    ],
+    "UserDimension": [
+      {
+        "DimensionId": "UserRole",
+        "DimensionValue": "T2",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "BusinessPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "CreditPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      }
+    ],
+    "WFId_": "00000000-0000-0000-0000-000000000000",
+    "TaskId_": "00000000-0000-0000-0000-000000000000",
+    "VersionId_": 1,
+    "BaseVersionId_": 0,
+    "IsLatestVersion_": true,
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "CreatedBy_": "adminMS",
+    "CreatedDate_": "2025-12-30T18:40:18.295518Z",
+    "UpdatedBy_": null,
+    "UpdatedDate_": null,
+    "t_": "FunctionalPolicy",
+    "ContextUserId_": "adminMS",
+    "IsValid_": true,
+    "IsVisible_": true,
+    "SnapshotId_": 0
+  },
+  {
+    "PolicyId": "bf798f49-572c-41bc-9cf2-7b66805cbb62",
+    "PolicyCategoryId": "b5436f9c-0213-444b-8ae0-51f93e7dfce1",
+    "FunctionalProfile": "55002473-b1cd-41b9-abce-33cd9fd29377",
+    "PolicyDescription": null,
+    "Inapplicable_": [],
+    "Associations_": [
+      "UserDimension"
+    ],
+    "UserDimension": [
+      {
+        "DimensionId": "UserRole",
+        "DimensionValue": "T3",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "BusinessPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "CreditPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      }
+    ],
+    "WFId_": "00000000-0000-0000-0000-000000000000",
+    "TaskId_": "00000000-0000-0000-0000-000000000000",
+    "VersionId_": 1,
+    "BaseVersionId_": 0,
+    "IsLatestVersion_": true,
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "CreatedBy_": "adminMS",
+    "CreatedDate_": "2026-01-12T18:09:29.083611Z",
+    "UpdatedBy_": null,
+    "UpdatedDate_": null,
+    "t_": "FunctionalPolicy",
+    "ContextUserId_": "adminMS",
+    "IsValid_": true,
+    "IsVisible_": true,
+    "SnapshotId_": 0
+  },
+  {
+    "PolicyId": "6cf36b46-6a50-4257-b0d9-5cff1cdba920",
+    "PolicyCategoryId": "b5436f9c-0213-444b-8ae0-51f93e7dfce1",
+    "FunctionalProfile": "78317ab6-7ce0-4b79-9b3c-f9da4187da66",
+    "PolicyDescription": null,
+    "Inapplicable_": [],
+    "Associations_": [
+      "UserDimension"
+    ],
+    "UserDimension": [
+      {
+        "DimensionId": "UserRole",
+        "DimensionValue": "SADM",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "BusinessPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      },
+      {
+        "DimensionId": "CreditPortfolio",
+        "DimensionValue": "ANY",
+        "Operator": null,
+        "Inapplicable_": []
+      }
+    ],
+    "WFId_": "00000000-0000-0000-0000-000000000000",
+    "TaskId_": "00000000-0000-0000-0000-000000000000",
+    "VersionId_": 2,
+    "BaseVersionId_": 1,
+    "IsLatestVersion_": true,
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "CreatedBy_": "adminMS",
+    "CreatedDate_": "2025-12-26T18:52:17.662042Z",
+    "UpdatedBy_": "adminMS",
+    "UpdatedDate_": "2026-02-19T15:10:34.40056Z",
+    "t_": "FunctionalPolicy",
+    "ContextUserId_": "adminMS",
+    "IsValid_": true,
+    "IsVisible_": true,
+    "SnapshotId_": 0
+  }
+]

@@ -1,0 +1,8 @@
+Entity.attr.model.Entity.viewModel.EntityEdit.BusinessPortfolio=Cartera de Negocio
+Entity.attr.model.Entity.viewModel.EntityEdit.CountryOfInc=País
+Entity.attr.model.Entity.viewModel.EntityEdit.EstablishmentDate=Fecha de Disposición Estimada 
+Entity.attr.model.Entity.viewModel.EntityEdit.OnList=Estatus de cumplimiento
+Entity.attr.model.Entity.viewModel.EntityEdit.PrimaryCreditOfficer=Ejecutivo de Crédito
+Entity.attr.model.Entity.viewModel.EntityEdit.ProvinceStateOfIncorporation=Estado/Provincia/Región
+Entity.attr.model.Entity.viewModel.EntityEdit.SystemId=ID del Estado Financiero
+Entity.visAttr.viewModel.EntityEdit.OtherOfficer=Gerente de Crédito

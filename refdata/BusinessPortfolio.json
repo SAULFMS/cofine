@@ -1,0 +1,372 @@
+[
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 1109416342,
+    "Key": "ARG",
+    "Value": "Argentina",
+    "HierarchyKey": "ARG",
+    "LevelId": "BusinessUnit",
+    "Parent": null,
+    "Ancestors": null,
+    "Inapplicable_": [],
+    "IsDeleted_": true,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 528997418,
+    "Key": "ARG",
+    "Value": "Argentina",
+    "HierarchyKey": "CB|LAMER|ARG",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 895329263,
+    "Key": "BOL",
+    "Value": "Bolivia",
+    "HierarchyKey": "CB|LAMER|BOL",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 107707230,
+    "Key": "BR",
+    "Value": "Brasil",
+    "HierarchyKey": "CB|LAMER|BR",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 1673791165,
+    "Key": "CH",
+    "Value": "Chile",
+    "HierarchyKey": "CB|LAMER|CH",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 293726580,
+    "Key": "COL",
+    "Value": "Colombia",
+    "HierarchyKey": "CB|LAMER|COL",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 1673791171,
+    "Key": "CR",
+    "Value": "Costa Rica",
+    "HierarchyKey": "CB|LAMER|CR",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 1634641184,
+    "Key": "CUB",
+    "Value": "Cuba",
+    "HierarchyKey": "CB|LAMER|CUB",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 515442654,
+    "Key": "DOM",
+    "Value": "República Dominicana",
+    "HierarchyKey": "CB|LAMER|DOM",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 1483377173,
+    "Key": "ECU",
+    "Value": "Ecuador",
+    "HierarchyKey": "CB|LAMER|ECU",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 2101729580,
+    "Key": "GTM",
+    "Value": "Guatemala",
+    "HierarchyKey": "CB|LAMER|GTM",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 1355769444,
+    "Key": "HND",
+    "Value": "Honduras",
+    "HierarchyKey": "CB|LAMER|HND",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 952484927,
+    "Key": "HTI",
+    "Value": "Haití",
+    "HierarchyKey": "CB|LAMER|HTI",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 1870398082,
+    "Key": "LAMER",
+    "Value": "Latinoamérica",
+    "HierarchyKey": "CB|LAMER",
+    "LevelId": "Region",
+    "Parent": "CB",
+    "Ancestors": [
+      "CB"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 418139372,
+    "Key": "MEX",
+    "Value": "México",
+    "HierarchyKey": "CB|LAMER|MEX",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 72010504,
+    "Key": "NIC",
+    "Value": "Nicaragua",
+    "HierarchyKey": "CB|LAMER|NIC",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 743806933,
+    "Key": "PAN",
+    "Value": "Panamá",
+    "HierarchyKey": "CB|LAMER|PAN",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 1982967355,
+    "Key": "PE",
+    "Value": "Perú",
+    "HierarchyKey": "CB|LAMER|PE",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 434630753,
+    "Key": "PRY",
+    "Value": "Paraguay",
+    "HierarchyKey": "CB|LAMER|PRY",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 182610202,
+    "Key": "SAL",
+    "Value": "El Salvador",
+    "HierarchyKey": "CB|LAMER|SAL",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 1916707848,
+    "Key": "URY",
+    "Value": "Uruguay",
+    "HierarchyKey": "CB|LAMER|URY",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  },
+  {
+    "Type": "BUSINESSPORTFOLIO",
+    "HierarchyKeyInt": 1026131939,
+    "Key": "VEN",
+    "Value": "Venezuela",
+    "HierarchyKey": "CB|LAMER|VEN",
+    "LevelId": "Country",
+    "Parent": "CB|LAMER",
+    "Ancestors": [
+      "CB",
+      "CB|LAMER"
+    ],
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "BusinessPortfolio"
+  }
+]

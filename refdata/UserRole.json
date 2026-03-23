@@ -1,0 +1,102 @@
+[
+  {
+    "Type": "USERROLE",
+    "KeyInt": 1412908248,
+    "Key": "AA",
+    "Value": "Administrador",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "UserRole"
+  },
+  {
+    "Type": "USERROLE",
+    "KeyInt": 250108834,
+    "Key": "AC",
+    "Value": "Credit Analyst",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "UserRole"
+  },
+  {
+    "Type": "USERROLE",
+    "KeyInt": 1199694873,
+    "Key": "CRMA",
+    "Value": "Credit Manager",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "UserRole"
+  },
+  {
+    "Type": "USERROLE",
+    "KeyInt": 250108831,
+    "Key": "DC",
+    "Value": "Directors",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "UserRole"
+  },
+  {
+    "Type": "USERROLE",
+    "KeyInt": 1643762324,
+    "Key": "HNP",
+    "Value": "Test profile",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "UserRole"
+  },
+  {
+    "Type": "USERROLE",
+    "KeyInt": 1109417031,
+    "Key": "PRA",
+    "Value": "Intern",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "UserRole"
+  },
+  {
+    "Type": "USERROLE",
+    "KeyInt": 1471660575,
+    "Key": "SADM",
+    "Value": "Super Administrator",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "UserRole"
+  },
+  {
+    "Type": "USERROLE",
+    "KeyInt": 71993672,
+    "Key": "SO",
+    "Value": "Partners",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "UserRole"
+  },
+  {
+    "Type": "USERROLE",
+    "KeyInt": 1083529092,
+    "Key": "T2",
+    "Value": "T2",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "UserRole"
+  },
+  {
+    "Type": "USERROLE",
+    "KeyInt": 1664928799,
+    "Key": "T3",
+    "Value": "Test 3",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "UserRole"
+  }
+]

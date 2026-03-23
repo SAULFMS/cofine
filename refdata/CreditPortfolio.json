@@ -1,0 +1,72 @@
+[
+  {
+    "Type": "CREDITPORTFOLIO",
+    "KeyInt": 152570766,
+    "Key": "AmerTeam",
+    "Value": "Americas Team",
+    "Inapplicable_": [],
+    "IsDeleted_": true,
+    "StatusId_": 1,
+    "t_": "CreditPortfolio"
+  },
+  {
+    "Type": "CREDITPORTFOLIO",
+    "KeyInt": 346946086,
+    "Key": "ApacTeam",
+    "Value": "APAC Team",
+    "Inapplicable_": [],
+    "IsDeleted_": true,
+    "StatusId_": 1,
+    "t_": "CreditPortfolio"
+  },
+  {
+    "Type": "CREDITPORTFOLIO",
+    "KeyInt": 1801701314,
+    "Key": "Codeprosa",
+    "Value": "CODEPROSA",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "CreditPortfolio"
+  },
+  {
+    "Type": "CREDITPORTFOLIO",
+    "KeyInt": 2009707028,
+    "Key": "CofineSofom",
+    "Value": "COFINE SOFOM",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "CreditPortfolio"
+  },
+  {
+    "Type": "CREDITPORTFOLIO",
+    "KeyInt": 120665200,
+    "Key": "CofineTech",
+    "Value": "COFINE TECH",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "CreditPortfolio"
+  },
+  {
+    "Type": "CREDITPORTFOLIO",
+    "KeyInt": 2095134473,
+    "Key": "CofineTfs",
+    "Value": "COFINE TFS",
+    "Inapplicable_": [],
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "t_": "CreditPortfolio"
+  },
+  {
+    "Type": "CREDITPORTFOLIO",
+    "KeyInt": 159273621,
+    "Key": "EmeaTeam",
+    "Value": "EMEA Team",
+    "Inapplicable_": [],
+    "IsDeleted_": true,
+    "StatusId_": 1,
+    "t_": "CreditPortfolio"
+  }
+]

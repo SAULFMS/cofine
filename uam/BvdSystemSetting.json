@@ -1,0 +1,30 @@
+[
+  {
+    "BvdSystemSettingId": "b9266f31-35a3-45dc-b059-c6ae7431e87e",
+    "BankFocusRestUrl": "https://api.bvdinfo.com/v1/bankfocus/companies/data",
+    "BankFocusUrl": "",
+    "BankFocusUserId": "",
+    "OsirisRestUrl": "https://api.bvdinfo.com/v1/orbis/Companies/data",
+    "OsirisUrl": "",
+    "OsirisUserId": "",
+    "SystemSettingId": "14700269-cb8b-462e-ae1d-16816ffa19f7",
+    "UseLegacyService": false,
+    "Inapplicable_": [],
+    "WFId_": "00000000-0000-0000-0000-000000000000",
+    "TaskId_": "00000000-0000-0000-0000-000000000000",
+    "VersionId_": 1,
+    "BaseVersionId_": 0,
+    "IsLatestVersion_": true,
+    "IsDeleted_": false,
+    "StatusId_": 1,
+    "CreatedBy_": "admin",
+    "CreatedDate_": "2025-12-09T04:32:27.333581Z",
+    "UpdatedBy_": "admin",
+    "UpdatedDate_": "2026-02-24T04:15:45.854549Z",
+    "t_": "BvdSystemSetting",
+    "ContextUserId_": "admin",
+    "IsValid_": true,
+    "IsVisible_": true,
+    "SnapshotId_": 0
+  }
+]

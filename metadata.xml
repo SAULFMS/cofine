@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <module id="Tenant" description="Default Tenant" tenantId="Tenant" major="1" minor="0" patch="4">
+    <loadAfter moduleRefId="Core" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="RiskOrigins" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="Entity" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="FinancialAnalysis" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="Map" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="RiskGrading" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="DataMovement" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="MapPdModels" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="DealStructuring" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="DealStructuringAdvanced" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="GlobalCashFlow" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="CommercialRealEstate" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="MapLgdModels" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="Global" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="MapLgdModelsAdvanced" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="CommercialRealEstatePdRatings" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="Covenant" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="BiStarSchema" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="Reis" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="RiskReturn" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="Workflow" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="Apac" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="Benchmark" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="BusinessInsights" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="Bvd" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="ClimateEsgScorePredictor" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="CommercialRealEstateLgdModels" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="ConfigConsole" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="CreditPresentation" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="EdfX" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="EuropeAfrica" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="FirbAnalysis" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="LicenseMeta" major="25" minor="31" patch="0" />
+    <loadAfter moduleRefId="Marq" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="MiddleEast" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="OfflineDataAnalysis" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="Raroc" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="RiskCalcLgd" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="Salesforce" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="SpreadingAutomation" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="TermSheet" major="26" minor="11" patch="0" />
+    <loadAfter moduleRefId="MoodysFinal" major="1" minor="0" patch="0" />
+    <probePath path="Config\metadata\Tenant\ra" />
+  </module>
+  <models>
+    <model id="Rules" source="custom_rules" versionEnable="true" dataProvider="postgres" modelCategory="system" resourceModuleId="Core" standardConfig="true">
+      <audit time="2016-09-14T19:07:51.630172Z" />
+    </model>
+    <model id="RuleExecution" source="custom_rule_execution" dataProvider="postgres" modelCategory="system" resourceModuleId="Core" standardConfig="true">
+      <audit time="2016-09-14T19:07:52.9692616Z" />
+    </model>
+    <model id="Report" source="custom_report" versionEnable="true" dataProvider="postgres" modelCategory="system" resourceModuleId="Core" root="true" standardConfig="true">
+      <audit time="2017-11-24T19:07:51.630172Z" />
+    </model>
+    <model id="Connector" source="custom_connector" versionEnable="true" dataProvider="postgres" modelCategory="system" resourceModuleId="Core" root="true" standardConfig="true">
+      <audit time="2020-10-08T20:07:51.630172Z" />
+    </model>
+    <model id="Widget" source="custom_widget" versionEnable="true" dataProvider="postgres" modelCategory="system" resourceModuleId="Core" root="true" standardConfig="true">
+      <audit time="2020-10-08T20:07:52.630172Z" />
+    </model>
+    <model id="UserRole" source="custom_lookup" dataProvider="postgres" modelCategory="ref" resourceModuleId="Core" standardConfig="true">
+      <audit userId="admin" time="2016-09-22T07:39:52.0141859Z" />
+    </model>
+    <model id="BusinessPortfolio" source="custom_lookup" hierarchy="true" dataProvider="postgres" modelCategory="ref" resourceModuleId="Core">
+      <audit userId="admin" time="20170220T044829" />
+    </model>
+    <model id="CreditPortfolio" source="custom_lookup" dataProvider="postgres" modelCategory="ref" resourceModuleId="Core" standardConfig="true">
+      <audit userId="admin" time="20161205T171440" />
+    </model>
+    <model id="Division" source="custom_lookup" dataProvider="postgres" modelCategory="ref" resourceModuleId="Entity" standardConfig="true" />
+    <model id="NaicsIndustry" source="custom_lookup" hierarchy="true" dataProvider="postgres" modelCategory="ref" resourceModuleId="Entity">
+      <audit userId="adminMS2" time="20260105T183534" />
+    </model>
+    <model id="EntityType" source="custom_lookup" dataProvider="postgres" modelCategory="ref" resourceModuleId="Entity" standardConfig="true" />
+    <model id="Entity" source="entity" versionEnable="true" dataProvider="postgres" resourceModuleId="Entity" root="true" createUniqueRule="ValidateUniquenessChecking" updateUniqueRule="ValidateUniquenessChecking" includeInDataGridCache="true">
+      <attribute id="CtmDateOfIncorporation" dataType="date" />
+      <attribute id="CtmSystemId" dataType="string" maxLength="50" />
+      <attribute id="CtmEstimateDispositionDate" dataType="date" />
+      <audit userId="adminMS" time="20260105T211348" />
+    </model>
+  </models>
+  <viewModels>
+    <viewModel id="EntityContactCreateAndEdit" primaryModel="Contact" resourceModuleId="Entity">
+      <group id="Default" order="1">
+        <attribute id="Email" resourceId="entity.label.Email" modelId="Contact" modelFieldId="Email" controlType="text" order="4">
+          <validator>
+            <pattern regex="/^[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\.[a-zA-Z0-9-.]+$/" shared="false" />
+          </validator>
+        </attribute>
+        <attribute id="FaxNo" hidden="true" resourceId="entity.label.faxNo" modelId="Contact" modelFieldId="FaxNo" controlType="text" order="7" />
+      </group>
+      <audit userId="adminMS" time="20251226T225142" />
+    </viewModel>
+    <viewModel id="EntityEdit" primaryModel="Entity" description="" resourceModuleId="Entity" allowDraft="true">
+      <group id="BasicDetails" type="accordion" order="1">
+        <group id="CustomerDetails" order="1">
+          <attribute id="SystemId" hidden="true" modelId="Entity" modelFieldId="SystemId" controlType="text" action="readonly" actionRule="IsSalesforceEntity" order="5" />
+          <attribute id="CtmSystemId" modelId="Entity" modelFieldId="CtmSystemId" controlType="text" order="6" />
+          <attribute id="LegalEntity" hidden="true" modelId="Entity" modelFieldId="LegalEntity" controlType="text" order="7" />
+          <attribute id="TaxId" modelId="Entity" modelFieldId="TaxId" controlType="text" order="8" />
+          <attribute id="CustomerSince" modelId="Entity" modelFieldId="CustomerSince" controlType="datepicker" order="9">
+            <validator>
+              <rule ruleName="ValidateCustomerSince" />
+            </validator>
+            <runRule>ValidateCustomerSince</runRule>
+          </attribute>
+          <attribute id="CountryOfInc" modelId="Entity" modelFieldId="CountryOfInc" controlType="singleselect" order="10" />
+          <attribute id="ProvinceStateOfIncorporation" modelId="Entity" modelFieldId="ProvinceStateOfIncorporation" controlType="singleselect" order="11">
+            <dependsOnAttributes>CountryOfInc</dependsOnAttributes>
+          </attribute>
+          <attribute id="EstablishmentDate" hidden="true" modelId="Entity" modelFieldId="EstablishmentDate" controlType="datepicker" order="12">
+            <validator>
+              <rule ruleName="ValidateDateOfIncorporation" />
+            </validator>
+            <runRule>ValidateDateOfIncorporation</runRule>
+          </attribute>
+          <attribute id="CtmDateOfIncorporation" modelId="Entity" modelFieldId="CtmDateOfIncorporation" controlType="datepicker" order="13" />
+          <attribute id="CtmEstimateDispositionDate" modelId="Entity" modelFieldId="CtmEstimateDispositionDate" controlType="datepicker" order="14" />
+          <attribute id="RegistrationNumber" modelId="Entity" modelFieldId="RegistrationNumber" controlType="text" order="15" />
+          <attribute id="OnList" modelId="Entity" modelFieldId="OnList" controlType="singleselect" order="16" />
+          <attribute id="ConnectedParty" modelId="Entity" modelFieldId="ConnectedParty" controlType="checkbox" order="17" />
+          <attribute id="Descriptions" modelId="Entity" modelFieldId="Descriptions" controlType="mtext" order="18" />
+          <attribute id="Gc23" hidden="true" modelId="Entity" modelFieldId="Gc23" controlType="text" action="show" actionRule="ShowMonYearBusinessStarted" order="19" />
+          <attribute id="Gc22" hidden="true" modelId="Entity" modelFieldId="Gc22" controlType="text" action="show" actionRule="ShowMonYearBusinessStarted" order="20" />
+          <attribute id="LockedDate" hidden="true" modelId="Entity" modelFieldId="LockedDate" controlType="datepicker" order="21" />
+          <attribute id="ExternalDataSources" hidden="true" modelId="Entity" modelFieldId="ExternalDataSources" controlType="multiselect" order="22" />
+          <attribute id="LockedBy" hidden="true" modelId="Entity" modelFieldId="LockedBy" controlType="singleselect" order="23" />
+          <attribute id="IsLocked" hidden="true" modelId="Entity" modelFieldId="IsLocked" controlType="checkbox" order="24" />
+          <attribute id="Liquidity" hidden="true" modelId="Entity" modelFieldId="Liquidity" controlType="text" decimals="2" order="25" />
+          <attribute id="NetWorth" hidden="true" modelId="Entity" modelFieldId="NetWorth" controlType="text" decimals="2" order="26" />
+        </group>
+        <group id="Officer" order="4">
+          <attribute id="PrimaryBankingOfficer" hidden="true" modelId="Entity" modelFieldId="PrimaryBankingOfficer" controlType="singleselect" order="1">
+            <validator>
+              <required value="true" />
+            </validator>
+          </attribute>
+        </group>
+        <group id="ContactDetails" order="5" />
+        <group id="Address" order="6" />
+      </group>
+      <group id="Documents" order="4" />
+      <group id="BvdBankFocus" action="show" actionRule="IsBvdEntity" order="5" />
+      <group id="Proposals" order="6" />
+      <group id="BvdOsiris" action="show" actionRule="IsBvdOsirisEntity" order="7" />
+      <group id="ReorganizationHistory" order="8" />
+      <group id="MoodysEntityData" type="accordion" action="show" actionRule="IsOrbisEntity" order="9" />
+      <group id="Ownership" type="accordion" action="show" actionRule="CanShowOwnerShipTab" order="10" />
+      <audit userId="adminMS" time="20260107T221509" />
+    </viewModel>
+  </viewModels>
+  <references>
+    <ref id="UserRole" modelRefId="UserRole" type="USERROLE" resourceModuleId="Core">
+      <audit userId="admin" time="20251217T171841" />
+    </ref>
+    <ref id="BusinessPortfolio" modelRefId="BusinessPortfolio" hierarchical="true" type="BUSINESSPORTFOLIO" noChildIsLeaf="true" numberOfLevels="3" resourceModuleId="Core">
+      <audit userId="adminMS" time="20251226T225702" />
+    </ref>
+    <ref id="CreditPortfolio" modelRefId="CreditPortfolio" type="CREDITPORTFOLIO" resourceModuleId="Core">
+      <audit userId="adminMS" time="20260105T172856" />
+    </ref>
+    <ref id="Division" modelRefId="Division" type="DIVISION" shared="false" resourceModuleId="Entity">
+      <audit userId="adminMS" time="20260105T175425" />
+    </ref>
+    <ref id="NaicsIndustry" modelRefId="NaicsIndustry" hierarchical="true" type="NAICSINDUSTRY" activeRoot="true" numberOfLevels="4" shared="false" resourceModuleId="Entity">
+      <audit userId="adminMS2" time="20260105T183535" />
+    </ref>
+    <ref id="EntityType" modelRefId="EntityType" type="ENTITYTYPE" shared="false" resourceModuleId="Entity">
+      <audit userId="adminMS" time="20260105T195117" />
+    </ref>
+  </references>
+</metadata>
